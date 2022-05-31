@@ -8,3 +8,4 @@
 - [협업전략](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%98%91%EC%97%85%EC%A0%84%EB%9E%B5)
 - [요구사항 정리](https://github.com/Han-Seung-Chan/airbnb/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
 - [회고1](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%9A%8C%EA%B3%A0)
+- [회고2](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%9A%8C%EA%B3%A02)
