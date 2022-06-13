@@ -9,4 +9,3 @@
 - [요구사항 정리](https://github.com/Han-Seung-Chan/airbnb/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
 - [회고 1주차](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%9A%8C%EA%B3%A0)
 - [회고 2주차](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%9A%8C%EA%B3%A02)
-- [회고 3주차](https://github.com/Han-Seung-Chan/airbnb/wiki/%ED%9A%8C%EA%B3%A03)
